@@ -24,3 +24,5 @@ Kernel source is in the [src-v1 release](../../releases/tag/src-v1).
 
 ## Warning
 Flash at your own risk. This can void your warranty, trip Knox, cause a bootloop or data loss. Keep your stock firmware o
+## Community
+SM-T225 Telegram group: https://t.me/gta7litegroup
